@@ -4,6 +4,10 @@ from starlette.middleware.cors import CORSMiddleware
 
 app = FastAPI()
 
+@app.get("/")
+async def home():
+    return "Hello World"
+
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["*"],
