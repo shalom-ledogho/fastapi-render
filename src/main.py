@@ -23,6 +23,6 @@ app.add_middleware(
         "localhost",
         "127.0.0.1",
         "0.0.0.0",
-        "fastapi-render-1-qqza.onrender.com",
+        "https://shalom-api-v1.onrender.com/",
     ],
 )
