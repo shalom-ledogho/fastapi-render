@@ -23,6 +23,7 @@ app.add_middleware(
         "localhost",
         "127.0.0.1",
         "0.0.0.0",
+        "0.0.0.0:10000"
         "shalom-api-v1.onrender.com",
     ],
 )
