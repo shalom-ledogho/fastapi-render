@@ -6,7 +6,7 @@ app = FastAPI()
 
 @app.get("/")
 async def home():
-    return "Hello World"
+    return {"message": "Hello World"}
 
 
 app.add_middleware(
