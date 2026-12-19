@@ -19,5 +19,6 @@ app.add_middleware(
 app.add_middleware(TrustedHostMiddleware, allowed_hosts=[
     "localhost",
     "127.0.0.1",
-    "http://0.0.0.0:8000"
+    "http://0.0.0.0:8000", 
+    "fastapi-render-1-ccsn.onrender.com"
 ])
