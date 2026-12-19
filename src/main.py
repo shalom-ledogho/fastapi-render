@@ -8,6 +8,7 @@ app = FastAPI()
 async def home():
     return "Hello World"
 
+
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["*"],
@@ -16,9 +17,12 @@ app.add_middleware(
     allow_credentials=True,
 )
 
-app.add_middleware(TrustedHostMiddleware, allowed_hosts=[
-    "localhost",
-    "127.0.0.1",
-    "http://0.0.0.0:8000", 
-    "fastapi-render-1-ccsn.onrender.com"
-])
+app.add_middleware(
+    TrustedHostMiddleware,
+    allowed_hosts=[
+        "localhost",
+        "127.0.0.1",
+        "0.0.0.0",
+        "fastapi-render-1-qqza.onrender.com",
+    ],
+)
